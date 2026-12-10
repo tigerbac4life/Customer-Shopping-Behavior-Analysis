@@ -89,7 +89,7 @@ An interactive dashboard with filters for subscription status, gender, category,
 | **Shipping** | Express shipping users spend slightly more ($60.48) than Standard ($58.46). |
 | **Top-rated products** | Gloves (3.86), Sandals (3.84), Boots (3.82), Hat (3.80), Skirt (3.78). |
 | **Best sellers** | Jewelry (Accessories), Blouse / Pants (Clothing), Sandals (Footwear), Jacket (Outerwear). |
-| **Age groups** | Young Adults contribute the most revenue ($62,143), followed by Middle-aged ($59,197), Adult ($55,978), and Senior ($55,763) — the spread is fairly narrow. |
+| **Age groups** | Teenager contribute the most revenue ($62,143), followed by Middle-aged ($59,197), Adult ($55,978), and Senior ($55,763) — the spread is fairly narrow. |
 | **Overall KPIs** | ~3.9K customers · $59.76 average purchase amount · 3.75 average review rating. |
 
 > 💡 Clothing and Accessories lead both revenue and sales volume, while Footwear and Outerwear trail behind.
@@ -122,7 +122,7 @@ customer-shopping-behavior-analysis/
 ├── customer_shopping_behavior.csv            # Raw dataset
 ├── customer_shopping_behavior_cleaned.csv    # Cleaned dataset (output of the Python notebook)
 ├── CustomerBehaviorAnalysis.ipynb            # Data cleaning, feature engineering, load to MySQL
-├── customer_behavior_sqlquerries.sql         # 10 business analysis queries (MySQL)
+├── customer_behavior_sqlquerries.sql         # 9 business analysis queries (MySQL)
 ├── customer_shopping_behavior.pbix           # Power BI dashboard
 ├── Dashboard.jpg                             # Dashboard image
 └── README.md
