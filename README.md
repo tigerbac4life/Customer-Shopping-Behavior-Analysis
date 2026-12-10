@@ -30,8 +30,6 @@ A leading retail company wants to better understand its customers' shopping beha
 | 1 | Data preparation & modeling: clean and transform the raw dataset | Python |
 | 2 | Data analysis: structure the data, simulate business transactions, extract insights on segments, loyalty, and purchase drivers | SQL (MySQL) |
 | 3 | Interactive dashboard highlighting key patterns and trends | Power BI |
-| 4 | Project report & presentation with findings and recommendations | PDF / Slides |
-| 5 | Well-structured GitHub repository | GitHub |
 
 ---
 
@@ -90,7 +88,6 @@ An interactive dashboard with filters for subscription status, gender, category,
 | **Repeat buyers** | Most repeat buyers (2,518) are **not** subscribed vs. 958 who are — a large untapped subscription opportunity. |
 | **Shipping** | Express shipping users spend slightly more ($60.48) than Standard ($58.46). |
 | **Top-rated products** | Gloves (3.86), Sandals (3.84), Boots (3.82), Hat (3.80), Skirt (3.78). |
-| **Discount-dependent products** | Hat (50.00%), Sneakers (49.66%), Coat (49.07%), Sweater (48.17%), Pants (47.37%). |
 | **Best sellers** | Jewelry (Accessories), Blouse / Pants (Clothing), Sandals (Footwear), Jacket (Outerwear). |
 | **Age groups** | Young Adults contribute the most revenue ($62,143), followed by Middle-aged ($59,197), Adult ($55,978), and Senior ($55,763) — the spread is fairly narrow. |
 | **Overall KPIs** | ~3.9K customers · $59.76 average purchase amount · 3.75 average review rating. |
