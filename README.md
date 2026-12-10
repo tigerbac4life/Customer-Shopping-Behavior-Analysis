@@ -103,7 +103,7 @@ An interactive dashboard with filters for subscription status, gender, category,
 
 The Power BI Customer Behavior Dashboard gives stakeholders a one-page view of customer behavior, with slicers to drill into any segment.
 
-![Dashboard](Dashboard.jpg)
+![Dashboard](customer_behavior_analysis/Dashboard.jpg)
 
 ---
 
@@ -127,6 +127,6 @@ customer-shopping-behavior-analysis/
 ├── CustomerBehaviorAnalysis.ipynb            # Data cleaning, feature engineering, load to MySQL
 ├── customer_behavior_sqlquerries.sql         # 10 business analysis queries (MySQL)
 ├── customer_shopping_behavior.pbix           # Power BI dashboard
-├── Dashboard.jpg                             # Dashboard screenshot
+├── Dashboard.jpg                             # Dashboard image
 └── README.md
 ```
